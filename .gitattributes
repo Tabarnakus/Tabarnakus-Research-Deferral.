@@ -1,0 +1,7 @@
+# Freeze the working-tree bytes of the package's text formats.
+.gitattributes text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.zip binary

@@ -1,13 +1,45 @@
-# Research Deferral v0.3 · private release candidate 2
+# Research Deferral v0.3 · reproduce the benchmark
 
-Extract the ZIP into an empty directory. In that directory run these commands with Python 3.9 or newer. They use only the standard library and finish offline.
+Use Python 3.9 or newer. All test and reproduction commands use only the standard library and run offline.
+
+## Get the files
+
+For a Git checkout, run the following commands. The URL has two dots before `git`. The destination directory has no trailing dot.
+
+```sh
+git clone https://github.com/Tabarnakus/Tabarnakus-Research-Deferral..git research-deferral
+cd research-deferral
+```
+
+Alternatively, extract the complete standalone ZIP into an empty directory. Open a terminal in the extracted directory containing `reproduce.py` and `MANIFEST.json`. Git is unnecessary for ZIP reproduction.
+
+## Run the checks
+
+On Windows with the Python launcher, run these commands in PowerShell:
+
+```powershell
+py -3 --version
+py -3 -B -m unittest -v
+py -3 -B reproduce.py
+```
+
+If the launcher is unavailable or a WindowsApps alias opens the Store, set the full path to your installed Python executable. Replace the example path with yours:
+
+```powershell
+$pythonExe = 'C:\Program Files\Python313\python.exe'
+& $pythonExe --version
+& $pythonExe -B -m unittest -v
+& $pythonExe -B reproduce.py
+```
+
+On Linux or macOS:
 
 ```sh
 python3 -B -m unittest -v
 python3 -B reproduce.py
 ```
 
-The 11 included tests cover the two benchmark implementations. The six earlier Qattara prototype tests and external project material are outside this package. The reproduction command verifies the manifest digests, reruns all three arms of both benchmarks, and checks every archived field, including the case-level traces, factual errors, deferrals and citation judgments. A mismatch exits with an error. The archive's recorded generator revisions supply provenance for the standalone run. Git is unnecessary. The Git commands in the original frozen protocols apply to the research checkout.
+Expect 11 passing tests, followed by `v02 full archive matched` and `v03 full archive matched` from the reproduction command. The manifest verifies the exact package-file bytes. The runner compares every archived field, including case-level traces, errors, deferrals and citation judgments. To verify the ZIP itself, compare its SHA-256 with a separately published SHA-256 for that exact ZIP. In PowerShell use `Get-FileHash -Algorithm SHA256 -LiteralPath 'C:\path\to\download.zip'`.
 
 ## Result
 
@@ -17,4 +49,4 @@ These figures describe a deterministic offline worker operating on controlled En
 
 ## Licenses and provenance
 
-See NOTICE.md for attribution and scope, LICENSES/ for the terms, and MANIFEST.json for the license, source and checksum of each payload file. The ZIP checksum also covers the manifest. Packaged Python code and tests carry MIT. Project documentation and synthetic research data carry CC BY 4.0. RC2 is staged privately pending publication approval.
+Credit: Research Deferral contributors, 2026. The packaged Python code and tests carry MIT. Project documentation and synthetic research data carry CC BY 4.0. See NOTICE.md for attribution and scope, LICENSES/ for the terms, and MANIFEST.json for file-level provenance and checksums.
