@@ -8,4 +8,4 @@ Copyright © 2026 Research Deferral contributors. The repository owner (Tabarnak
 
 The grants apply solely to the listed RC2 content and rights held by its licensors. Private logs, sealed records, credentials, the wider T36 codebase and other repository material are outside the grants. No trademark, branding, endorsement or logo rights are granted, including rights in the T36 name. Third-party rights remain with their holders.
 
-The original frozen protocols record licensing decisions as pending at the time of those experiments. This notice and manifest record the subsequent RC2 licensing decision for the packaged files. Changes since RC1 concern licensing and packaging metadata. This candidate remains staged privately pending a separate publication decision.
+The original frozen protocols record licensing decisions as pending at the time of those experiments. This notice and manifest record the subsequent RC2 licensing decision for the packaged files. Changes since RC1 concern licensing and packaging metadata. The RC2 benchmark is public. Its publication does not open the private packaging workspace or its repository history.
