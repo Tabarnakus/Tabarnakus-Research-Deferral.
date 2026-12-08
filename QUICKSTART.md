@@ -41,6 +41,8 @@ python3 -B reproduce.py
 
 Expect 11 passing tests, followed by `v02 full archive matched` and `v03 full archive matched` from the reproduction command. The manifest verifies the exact package-file bytes. The runner compares every archived field, including case-level traces, errors, deferrals and citation judgments. To verify the ZIP itself, compare its SHA-256 with a separately published SHA-256 for that exact ZIP. In PowerShell use `Get-FileHash -Algorithm SHA256 -LiteralPath 'C:\path\to\download.zip'`.
 
+Use the test and reproduction commands above for a public checkout. The frozen protocols also describe `benchmark.py --verify` and `benchmark_v03.py --verify`. Those commands derive the generator commit (`code_sha`) from local Git history. The public repository has a different history from the checkout that generated the archives, so a full comparison can fail even when every case matches. `reproduce.py` first checks the packaged bytes, then supplies the recorded generator revisions and compares the complete reruns with the archives.
+
 ## Result
 
 On 14 author-designed synthetic families, at matched coverage of 11 answers, v0.2 selective made 8 errors, v0.3 selective made 1, and always-research made 0. At the frozen operating point, v0.3 selective used 9 lookups versus 14 for always-research and missed one correction. In the Dune case, the supplied ledger appeared applicable. Retrieval exposed a correction from 15 seats to 17. See `v03/result.json` for every case, including the unresolved ones.
