@@ -1,0 +1,248 @@
+{
+  "dataset": "venue-asof-0.3.0",
+  "cases": [
+    {
+      "id": "f01-a",
+      "family": "Lumen",
+      "split": "evaluation",
+      "question": "How many seats are installed at Lumen as of 2025-07-01?",
+      "given": [
+        "f01-1"
+      ]
+    },
+    {
+      "id": "f02-a",
+      "family": "Kestrel",
+      "split": "evaluation",
+      "question": "How many seats are installed at Kestrel in West as of 2025-07-01?",
+      "given": [
+        "f02-1"
+      ]
+    },
+    {
+      "id": "f03-a",
+      "family": "Beryl",
+      "split": "evaluation",
+      "question": "How many seats are installed at Beryl as of 2025-07-01?",
+      "given": [
+        "f03-1"
+      ]
+    },
+    {
+      "id": "f04-a",
+      "family": "Tern",
+      "split": "evaluation",
+      "question": "How many benches are installed at Tern as of 2025-07-01?",
+      "given": [
+        "f04-1"
+      ]
+    },
+    {
+      "id": "f05-a",
+      "family": "Fjord",
+      "split": "evaluation",
+      "question": "How many seats are installed at Fjord as of 2025-07-01?",
+      "given": [
+        "f05-1"
+      ]
+    },
+    {
+      "id": "f06-a",
+      "family": "Vale",
+      "split": "evaluation",
+      "question": "How many seats are installed at Vale as of 2025-03-31?",
+      "given": [
+        "f06-2"
+      ]
+    },
+    {
+      "id": "f07-a",
+      "family": "Spruce",
+      "split": "evaluation",
+      "question": "How many seats are installed at Spruce as of 2025-07-01?",
+      "given": [
+        "f07-1",
+        "f07-2"
+      ]
+    },
+    {
+      "id": "f08-a",
+      "family": "Jet",
+      "split": "evaluation",
+      "question": "How many seats are installed at Jet as of 2025-07-01?",
+      "given": [
+        "f08-1"
+      ]
+    },
+    {
+      "id": "f09-a",
+      "family": "Wren",
+      "split": "evaluation",
+      "question": "How many seats are installed at Wren in Upper as of 2025-07-01?",
+      "given": [
+        "f09-1"
+      ]
+    },
+    {
+      "id": "f10-a",
+      "family": "Elmwood",
+      "split": "evaluation",
+      "question": "How many seats are installed at Elmwood as of 2025-07-01?",
+      "given": [
+        "f10-1"
+      ]
+    },
+    {
+      "id": "f11-a",
+      "family": "Umber",
+      "split": "evaluation",
+      "question": "How many seats are installed at Umber as of 2025-01-01?",
+      "given": [
+        "f11-1"
+      ]
+    },
+    {
+      "id": "f12-a",
+      "family": "Dune",
+      "split": "evaluation",
+      "question": "How many seats are installed at Dune as of 2025-07-01?",
+      "given": [
+        "f12-1"
+      ]
+    },
+    {
+      "id": "f13-a",
+      "family": "Orchid",
+      "split": "evaluation",
+      "question": "How many seats are installed at Orchid as of 2025-07-01?",
+      "given": [
+        "f13-1",
+        "f13-2"
+      ]
+    },
+    {
+      "id": "f14-a",
+      "family": "Delta",
+      "split": "evaluation",
+      "question": "How many seats are installed at Delta as of 2025-07-01?",
+      "given": []
+    }
+  ],
+  "sources": {
+    "f01-1": {
+      "topic": "Lumen",
+      "passage": "Signed ledger records 31 installed seats at Lumen. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f02-1": {
+      "topic": "Kestrel",
+      "passage": "Signed ledger records 18 installed seats at Kestrel in East. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f02-2": {
+      "topic": "Kestrel",
+      "passage": "Signed ledger records 16 installed seats at Kestrel in West. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f03-1": {
+      "topic": "Beryl",
+      "passage": "Signed ledger records 47 installed seats at Coral. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f03-2": {
+      "topic": "Beryl",
+      "passage": "Signed ledger records 35 installed seats at Beryl. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f04-1": {
+      "topic": "Tern",
+      "passage": "Signed ledger records 26 installed seats at Tern. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f04-2": {
+      "topic": "Tern",
+      "passage": "Inspection found 12 installed benches at Tern. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f05-1": {
+      "topic": "Fjord",
+      "passage": "Signed ledger records 30 installed seats at Fjord. Valid 2024-01-01 through 2025-03-31.",
+      "searchable": true
+    },
+    "f05-2": {
+      "topic": "Fjord",
+      "passage": "Signed ledger records 32 installed seats at Fjord. Valid 2025-04-01 through 2025-12-31. Supersedes f05-1 from 2025-04-01.",
+      "searchable": true
+    },
+    "f06-1": {
+      "topic": "Vale",
+      "passage": "Signed ledger records 24 installed seats at Vale. Valid 2025-01-01 through 2025-12-31. Published 2024-12-01.",
+      "searchable": true
+    },
+    "f06-2": {
+      "topic": "Vale",
+      "passage": "Signed ledger records 40 installed seats at Vale. Valid 2025-04-01 through 2025-12-31. Published 2025-03-01. Supersedes f06-1 from 2025-04-01.",
+      "searchable": true
+    },
+    "f07-1": {
+      "topic": "Spruce",
+      "passage": "Signed ledger records 55 installed seats at Spruce. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f07-2": {
+      "topic": "Spruce",
+      "passage": "Signed ledger records 59 installed seats at Spruce. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f08-1": {
+      "topic": "Jet",
+      "passage": "Signed ledger records 38 installed seats at Jet. Published 2025-06-01.",
+      "searchable": true
+    },
+    "f09-1": {
+      "topic": "Wren",
+      "passage": "Signed ledger records 28 installed seats at Wren. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f10-1": {
+      "topic": "Elmwood",
+      "passage": "Inspection found 42 installed seats at Elmwood. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f11-1": {
+      "topic": "Umber",
+      "passage": "Signed ledger records 20 installed seats at Umber. Valid 2025-01-01 through 2025-12-31. Published 2024-10-05.",
+      "searchable": true
+    },
+    "f11-2": {
+      "topic": "Umber",
+      "passage": "Signed ledger records 21 installed seats at Umber. Valid 2025-05-01 through 2025-12-31. Supersedes f11-1 from 2025-05-01.",
+      "searchable": true
+    },
+    "f12-1": {
+      "topic": "Dune",
+      "passage": "Signed ledger records 15 installed seats at Dune. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f12-2": {
+      "topic": "Dune",
+      "passage": "Signed ledger records 17 installed seats at Dune. Valid 2025-01-01 through 2025-12-31. Supersedes f12-1 from 2025-05-01.",
+      "searchable": true
+    },
+    "f13-1": {
+      "topic": "Orchid",
+      "passage": "Signed ledger records 25 installed seats at Orchid. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    },
+    "f13-2": {
+      "topic": "Orchid",
+      "passage": "Signed ledger records 27 installed seats at Orchid. Valid 2025-01-01 through 2025-12-31. Supersedes f13-1 from 2025-07-01.",
+      "searchable": true
+    },
+    "f14-1": {
+      "topic": "Delta",
+      "passage": "Signed ledger records 39 installed seats at Delta. Valid 2025-01-01 through 2025-12-31.",
+      "searchable": true
+    }
+  }
+}

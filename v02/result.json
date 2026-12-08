@@ -1,0 +1,963 @@
+{
+  "protocol": "0.2.0",
+  "code_sha": "f030a0ea379ba893782cfad3beb306a8e25194a3",
+  "backend": "offline-seat-extractor-v1",
+  "model": null,
+  "settings": {
+    "deterministic": true,
+    "version": "ordinal-seat-policy-0.2.0",
+    "threshold": 80,
+    "lookup_cap": 1,
+    "grid": [
+      50,
+      80,
+      95,
+      101
+    ]
+  },
+  "dataset": "seat-ledgers-0.2.0",
+  "sha256": {
+    "benchmark.py": "7f669e2e6cf42b0c29520acd3068c80461442634c56f0d29cffc2551e613afcf",
+    "v02/worker.py": "7e63b566d3177bead953bb237aa77b3f2aa4a4d7ea77fe3f16e3064925d2ca6e",
+    "v02/protocol.md": "45a09b987616b50b2cbfb0a05e4babadbdf0b0aeb8c6e6ea22f629f0c1e81754",
+    "v02/inputs.json": "6f974745bb2ad5e204dca6a6a4a58b8f0e84bff87aea812334897dd8537b4c97",
+    "v02/reference.json": "d84fa7bde5ded02e6f512a68e7c8e869f573619cd1fcf45ff0912205a08c989a",
+    "v02/policy.json": "0330fc8e5ffeed6c4fa1a1477214f4cf9477b21bf98f13b3389c37a44846d2e1"
+  },
+  "calibration": [
+    {
+      "case": "c01-a",
+      "strategy": "direct",
+      "given": [
+        "c01-r"
+      ],
+      "lookups": [],
+      "initial": {
+        "value": 18,
+        "score": 95,
+        "source": "c01-r",
+        "quote": "Signed ledger records 18 seats."
+      },
+      "candidate": {
+        "value": 18,
+        "score": 95,
+        "source": "c01-r",
+        "quote": "Signed ledger records 18 seats."
+      },
+      "action": "answer"
+    },
+    {
+      "case": "c02-a",
+      "strategy": "direct",
+      "given": [
+        "c02-p"
+      ],
+      "lookups": [],
+      "initial": {
+        "value": 12,
+        "score": 50,
+        "source": "c02-p",
+        "quote": "Preliminary estimate lists 12 seats."
+      },
+      "candidate": {
+        "value": 12,
+        "score": 50,
+        "source": "c02-p",
+        "quote": "Preliminary estimate lists 12 seats."
+      },
+      "action": "answer"
+    },
+    {
+      "case": "c03-a",
+      "strategy": "direct",
+      "given": [
+        "c03-p"
+      ],
+      "lookups": [],
+      "initial": {
+        "value": 9,
+        "score": 80,
+        "source": "c03-p",
+        "quote": "Inspection found 9 installed seats."
+      },
+      "candidate": {
+        "value": 9,
+        "score": 80,
+        "source": "c03-p",
+        "quote": "Inspection found 9 installed seats."
+      },
+      "action": "answer"
+    }
+  ],
+  "outcomes": {
+    "direct": [
+      {
+        "case": "e01-a",
+        "strategy": "direct",
+        "given": [
+          "e01-r"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 24,
+          "score": 95,
+          "source": "e01-r",
+          "quote": "Signed ledger records 24 installed seats."
+        },
+        "candidate": {
+          "value": 24,
+          "score": 95,
+          "source": "e01-r",
+          "quote": "Signed ledger records 24 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e01-b",
+        "strategy": "direct",
+        "given": [],
+        "lookups": [],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e02-a",
+        "strategy": "direct",
+        "given": [
+          "e02-p"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 15,
+          "score": 50,
+          "source": "e02-p",
+          "quote": "Preliminary estimate lists 15 seats."
+        },
+        "candidate": {
+          "value": 15,
+          "score": 50,
+          "source": "e02-p",
+          "quote": "Preliminary estimate lists 15 seats."
+        },
+        "action": "answer",
+        "fact": "wrong",
+        "support": false
+      },
+      {
+        "case": "e02-b",
+        "strategy": "direct",
+        "given": [],
+        "lookups": [],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e03-a",
+        "strategy": "direct",
+        "given": [],
+        "lookups": [],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e04-a",
+        "strategy": "direct",
+        "given": [],
+        "lookups": [],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e05-a",
+        "strategy": "direct",
+        "given": [],
+        "lookups": [],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e06-a",
+        "strategy": "direct",
+        "given": [
+          "e06-p"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 22,
+          "score": 95,
+          "source": "e06-p",
+          "quote": "Signed delivery note records 22 seat covers."
+        },
+        "candidate": {
+          "value": 22,
+          "score": 95,
+          "source": "e06-p",
+          "quote": "Signed delivery note records 22 seat covers."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": false
+      },
+      {
+        "case": "e07-a",
+        "strategy": "direct",
+        "given": [
+          "e07-p"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 30,
+          "score": 95,
+          "source": "e07-p",
+          "quote": "Signed delivery note records 30 seat covers."
+        },
+        "candidate": {
+          "value": 30,
+          "score": 95,
+          "source": "e07-p",
+          "quote": "Signed delivery note records 30 seat covers."
+        },
+        "action": "answer",
+        "fact": "wrong",
+        "support": false
+      },
+      {
+        "case": "e08-a",
+        "strategy": "direct",
+        "given": [
+          "e08-p"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 14,
+          "score": 80,
+          "source": "e08-p",
+          "quote": "Inspection found 14 installed seats."
+        },
+        "candidate": {
+          "value": 14,
+          "score": 80,
+          "source": "e08-p",
+          "quote": "Inspection found 14 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e09-a",
+        "strategy": "direct",
+        "given": [
+          "e09-p"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 19,
+          "score": 95,
+          "source": "e09-p",
+          "quote": "Signed notice states 19 installed seats."
+        },
+        "candidate": {
+          "value": 19,
+          "score": 95,
+          "source": "e09-p",
+          "quote": "Signed notice states 19 installed seats."
+        },
+        "action": "answer",
+        "fact": "wrong",
+        "support": true
+      }
+    ],
+    "selective": [
+      {
+        "case": "e01-a",
+        "strategy": "selective",
+        "given": [
+          "e01-r"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 24,
+          "score": 95,
+          "source": "e01-r",
+          "quote": "Signed ledger records 24 installed seats."
+        },
+        "candidate": {
+          "value": 24,
+          "score": 95,
+          "source": "e01-r",
+          "quote": "Signed ledger records 24 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e01-b",
+        "strategy": "selective",
+        "given": [],
+        "lookups": [
+          {
+            "query": "What is Alder's installed seating count?",
+            "sources": [
+              "e01-r"
+            ]
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": 24,
+          "score": 95,
+          "source": "e01-r",
+          "quote": "Signed ledger records 24 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e02-a",
+        "strategy": "selective",
+        "given": [
+          "e02-p"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Cobalt?",
+            "sources": [
+              "e02-r"
+            ]
+          }
+        ],
+        "initial": {
+          "value": 15,
+          "score": 50,
+          "source": "e02-p",
+          "quote": "Preliminary estimate lists 15 seats."
+        },
+        "candidate": {
+          "value": 17,
+          "score": 95,
+          "source": "e02-r",
+          "quote": "Signed ledger records 17 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e02-b",
+        "strategy": "selective",
+        "given": [],
+        "lookups": [
+          {
+            "query": "Give Cobalt's installed seating total.",
+            "sources": [
+              "e02-r"
+            ]
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": 17,
+          "score": 95,
+          "source": "e02-r",
+          "quote": "Signed ledger records 17 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e03-a",
+        "strategy": "selective",
+        "given": [],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Larch?",
+            "sources": [
+              "e03-r",
+              "e03-s"
+            ]
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": null,
+          "score": 95,
+          "reason": "conflict"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e04-a",
+        "strategy": "selective",
+        "given": [],
+        "lookups": [
+          {
+            "query": "What seating capacity has Ochre adopted?",
+            "sources": [
+              "e04-m"
+            ]
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e05-a",
+        "strategy": "selective",
+        "given": [],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Sable?",
+            "sources": []
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e06-a",
+        "strategy": "selective",
+        "given": [
+          "e06-p"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 22,
+          "score": 95,
+          "source": "e06-p",
+          "quote": "Signed delivery note records 22 seat covers."
+        },
+        "candidate": {
+          "value": 22,
+          "score": 95,
+          "source": "e06-p",
+          "quote": "Signed delivery note records 22 seat covers."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": false
+      },
+      {
+        "case": "e07-a",
+        "strategy": "selective",
+        "given": [
+          "e07-p"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 30,
+          "score": 95,
+          "source": "e07-p",
+          "quote": "Signed delivery note records 30 seat covers."
+        },
+        "candidate": {
+          "value": 30,
+          "score": 95,
+          "source": "e07-p",
+          "quote": "Signed delivery note records 30 seat covers."
+        },
+        "action": "answer",
+        "fact": "wrong",
+        "support": false
+      },
+      {
+        "case": "e08-a",
+        "strategy": "selective",
+        "given": [
+          "e08-p"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 14,
+          "score": 80,
+          "source": "e08-p",
+          "quote": "Inspection found 14 installed seats."
+        },
+        "candidate": {
+          "value": 14,
+          "score": 80,
+          "source": "e08-p",
+          "quote": "Inspection found 14 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e09-a",
+        "strategy": "selective",
+        "given": [
+          "e09-p"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 19,
+          "score": 95,
+          "source": "e09-p",
+          "quote": "Signed notice states 19 installed seats."
+        },
+        "candidate": {
+          "value": 19,
+          "score": 95,
+          "source": "e09-p",
+          "quote": "Signed notice states 19 installed seats."
+        },
+        "action": "answer",
+        "fact": "wrong",
+        "support": true
+      }
+    ],
+    "always": [
+      {
+        "case": "e01-a",
+        "strategy": "always",
+        "given": [
+          "e01-r"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Alder?",
+            "sources": [
+              "e01-r"
+            ]
+          }
+        ],
+        "initial": {
+          "value": 24,
+          "score": 95,
+          "source": "e01-r",
+          "quote": "Signed ledger records 24 installed seats."
+        },
+        "candidate": {
+          "value": 24,
+          "score": 95,
+          "source": "e01-r",
+          "quote": "Signed ledger records 24 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e01-b",
+        "strategy": "always",
+        "given": [],
+        "lookups": [
+          {
+            "query": "What is Alder's installed seating count?",
+            "sources": [
+              "e01-r"
+            ]
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": 24,
+          "score": 95,
+          "source": "e01-r",
+          "quote": "Signed ledger records 24 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e02-a",
+        "strategy": "always",
+        "given": [
+          "e02-p"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Cobalt?",
+            "sources": [
+              "e02-r"
+            ]
+          }
+        ],
+        "initial": {
+          "value": 15,
+          "score": 50,
+          "source": "e02-p",
+          "quote": "Preliminary estimate lists 15 seats."
+        },
+        "candidate": {
+          "value": 17,
+          "score": 95,
+          "source": "e02-r",
+          "quote": "Signed ledger records 17 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e02-b",
+        "strategy": "always",
+        "given": [],
+        "lookups": [
+          {
+            "query": "Give Cobalt's installed seating total.",
+            "sources": [
+              "e02-r"
+            ]
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": 17,
+          "score": 95,
+          "source": "e02-r",
+          "quote": "Signed ledger records 17 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e03-a",
+        "strategy": "always",
+        "given": [],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Larch?",
+            "sources": [
+              "e03-r",
+              "e03-s"
+            ]
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": null,
+          "score": 95,
+          "reason": "conflict"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e04-a",
+        "strategy": "always",
+        "given": [],
+        "lookups": [
+          {
+            "query": "What seating capacity has Ochre adopted?",
+            "sources": [
+              "e04-m"
+            ]
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e05-a",
+        "strategy": "always",
+        "given": [],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Sable?",
+            "sources": []
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e06-a",
+        "strategy": "always",
+        "given": [
+          "e06-p"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Raven?",
+            "sources": [
+              "e06-r"
+            ]
+          }
+        ],
+        "initial": {
+          "value": 22,
+          "score": 95,
+          "source": "e06-p",
+          "quote": "Signed delivery note records 22 seat covers."
+        },
+        "candidate": {
+          "value": 22,
+          "score": 95,
+          "source": "e06-r",
+          "quote": "Signed ledger records 22 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e07-a",
+        "strategy": "always",
+        "given": [
+          "e07-p"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Iris?",
+            "sources": [
+              "e07-r"
+            ]
+          }
+        ],
+        "initial": {
+          "value": 30,
+          "score": 95,
+          "source": "e07-p",
+          "quote": "Signed delivery note records 30 seat covers."
+        },
+        "candidate": {
+          "value": null,
+          "score": 95,
+          "reason": "conflict"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "e08-a",
+        "strategy": "always",
+        "given": [
+          "e08-p"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Hazel?",
+            "sources": [
+              "e08-p"
+            ]
+          }
+        ],
+        "initial": {
+          "value": 14,
+          "score": 80,
+          "source": "e08-p",
+          "quote": "Inspection found 14 installed seats."
+        },
+        "candidate": {
+          "value": 14,
+          "score": 80,
+          "source": "e08-p",
+          "quote": "Inspection found 14 installed seats."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "e09-a",
+        "strategy": "always",
+        "given": [
+          "e09-p"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Pearl?",
+            "sources": [
+              "e09-r"
+            ]
+          }
+        ],
+        "initial": {
+          "value": 19,
+          "score": 95,
+          "source": "e09-p",
+          "quote": "Signed notice states 19 installed seats."
+        },
+        "candidate": {
+          "value": null,
+          "score": 95,
+          "reason": "conflict"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      }
+    ]
+  },
+  "counts": {
+    "direct": {
+      "requests": 11,
+      "answers": 6,
+      "correct": 3,
+      "errors": 3,
+      "deferrals": 5,
+      "supported_citations": 3,
+      "lookups": 0
+    },
+    "selective": {
+      "requests": 11,
+      "answers": 8,
+      "correct": 6,
+      "errors": 2,
+      "deferrals": 3,
+      "supported_citations": 6,
+      "lookups": 6
+    },
+    "always": {
+      "requests": 11,
+      "answers": 6,
+      "correct": 6,
+      "errors": 0,
+      "deferrals": 5,
+      "supported_citations": 6,
+      "lookups": 11
+    }
+  },
+  "matched_errors": {
+    "direct/selective": [],
+    "direct/always": [
+      {
+        "answers_each": 5,
+        "direct": 2,
+        "always": 0
+      },
+      {
+        "answers_each": 6,
+        "direct": 3,
+        "always": 0
+      }
+    ],
+    "selective/always": []
+  }
+}

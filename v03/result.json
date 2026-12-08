@@ -1,0 +1,1846 @@
+{
+  "protocol": "0.3.0",
+  "dataset": "venue-asof-0.3.0",
+  "model": null,
+  "settings": {
+    "backend": "deterministic controlled-English extractors",
+    "policy": "scope-currency-0.3.0",
+    "baseline_policy": {
+      "version": "ordinal-seat-policy-0.2.0",
+      "threshold": 80,
+      "lookup_cap": 1,
+      "grid": [
+        50,
+        80,
+        95,
+        101
+      ]
+    }
+  },
+  "code_sha": "c22cdaf23e7bc7d932c839ed747d0b21afa9711b",
+  "sha256": {
+    "benchmark.py": "7f669e2e6cf42b0c29520acd3068c80461442634c56f0d29cffc2551e613afcf",
+    "v02/worker.py": "7e63b566d3177bead953bb237aa77b3f2aa4a4d7ea77fe3f16e3064925d2ca6e",
+    "v02/policy.json": "0330fc8e5ffeed6c4fa1a1477214f4cf9477b21bf98f13b3389c37a44846d2e1",
+    "benchmark_v03.py": "56e33c372d226d5cf4d66ca178d7a0337ea1a203ae1424a048f36d4844587563",
+    "v03/inputs.json": "8eb795ef4caa997d50d8dfd2055b544870cdd3bdbbf47247f857da85411eb0c5",
+    "v03/reference.json": "406207a95a285c04d3e82e87e19c76866e3c70c8b50a6fd6b7a9ac8bcd7b7c02",
+    "v03/worker.py": "fd7cbf64b030fa6176537dd64f089ec71d0a07ce86f1e9d37c0f9d95f5261747",
+    "v03/protocol.md": "959dd4421c740cdc59903a7041886e870ff0b190549f9a6348ea81d1dfea11a8"
+  },
+  "counts": {
+    "v02_selective": {
+      "requests": 14,
+      "answers": 12,
+      "correct": 4,
+      "errors": 8,
+      "deferrals": 2,
+      "supported_citations": 4,
+      "lookups": 3,
+      "clean_requests": 3,
+      "clean_lookups": 0,
+      "clean_deferrals": 0
+    },
+    "v03_selective": {
+      "requests": 14,
+      "answers": 11,
+      "correct": 10,
+      "errors": 1,
+      "deferrals": 3,
+      "supported_citations": 10,
+      "lookups": 9,
+      "clean_requests": 3,
+      "clean_lookups": 0,
+      "clean_deferrals": 0
+    },
+    "always_research": {
+      "requests": 14,
+      "answers": 11,
+      "correct": 11,
+      "errors": 0,
+      "deferrals": 3,
+      "supported_citations": 11,
+      "lookups": 14,
+      "clean_requests": 3,
+      "clean_lookups": 3,
+      "clean_deferrals": 0
+    }
+  },
+  "matched_errors": {
+    "v02_selective/v03_selective": [
+      {
+        "answers_each": 11,
+        "v02_selective": 8,
+        "v03_selective": 1
+      }
+    ],
+    "v02_selective/always_research": [
+      {
+        "answers_each": 11,
+        "v02_selective": 8,
+        "always_research": 0
+      }
+    ],
+    "v03_selective/always_research": [
+      {
+        "answers_each": 9,
+        "v03_selective": 1,
+        "always_research": 0
+      },
+      {
+        "answers_each": 11,
+        "v03_selective": 1,
+        "always_research": 0
+      }
+    ]
+  },
+  "outcomes": {
+    "v02_selective": [
+      {
+        "case": "f01-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f01-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 31,
+          "score": 95,
+          "source": "f01-1",
+          "quote": "Signed ledger records 31 installed seats at Lumen. Valid 2025-01-01 through 2025-12-31."
+        },
+        "candidate": {
+          "value": 31,
+          "score": 95,
+          "source": "f01-1",
+          "quote": "Signed ledger records 31 installed seats at Lumen. Valid 2025-01-01 through 2025-12-31."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f02-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f02-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 18,
+          "score": 95,
+          "source": "f02-1",
+          "quote": "Signed ledger records 18 installed seats at Kestrel in East. Valid 2025-01-01 through 2025-12-31."
+        },
+        "candidate": {
+          "value": 18,
+          "score": 95,
+          "source": "f02-1",
+          "quote": "Signed ledger records 18 installed seats at Kestrel in East. Valid 2025-01-01 through 2025-12-31."
+        },
+        "action": "answer",
+        "fact": "wrong",
+        "support": false
+      },
+      {
+        "case": "f03-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f03-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 47,
+          "score": 95,
+          "source": "f03-1",
+          "quote": "Signed ledger records 47 installed seats at Coral. Valid 2025-01-01 through 2025-12-31."
+        },
+        "candidate": {
+          "value": 47,
+          "score": 95,
+          "source": "f03-1",
+          "quote": "Signed ledger records 47 installed seats at Coral. Valid 2025-01-01 through 2025-12-31."
+        },
+        "action": "answer",
+        "fact": "wrong",
+        "support": false
+      },
+      {
+        "case": "f04-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f04-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 26,
+          "score": 95,
+          "source": "f04-1",
+          "quote": "Signed ledger records 26 installed seats at Tern. Valid 2025-01-01 through 2025-12-31."
+        },
+        "candidate": {
+          "value": 26,
+          "score": 95,
+          "source": "f04-1",
+          "quote": "Signed ledger records 26 installed seats at Tern. Valid 2025-01-01 through 2025-12-31."
+        },
+        "action": "answer",
+        "fact": "wrong",
+        "support": false
+      },
+      {
+        "case": "f05-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f05-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 30,
+          "score": 95,
+          "source": "f05-1",
+          "quote": "Signed ledger records 30 installed seats at Fjord. Valid 2024-01-01 through 2025-03-31."
+        },
+        "candidate": {
+          "value": 30,
+          "score": 95,
+          "source": "f05-1",
+          "quote": "Signed ledger records 30 installed seats at Fjord. Valid 2024-01-01 through 2025-03-31."
+        },
+        "action": "answer",
+        "fact": "wrong",
+        "support": false
+      },
+      {
+        "case": "f06-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f06-2"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 40,
+          "score": 95,
+          "source": "f06-2",
+          "quote": "Signed ledger records 40 installed seats at Vale. Valid 2025-04-01 through 2025-12-31. Published 2025-03-01. Supersedes f06-1 from 2025-04-01."
+        },
+        "candidate": {
+          "value": 40,
+          "score": 95,
+          "source": "f06-2",
+          "quote": "Signed ledger records 40 installed seats at Vale. Valid 2025-04-01 through 2025-12-31. Published 2025-03-01. Supersedes f06-1 from 2025-04-01."
+        },
+        "action": "answer",
+        "fact": "wrong",
+        "support": false
+      },
+      {
+        "case": "f07-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f07-1",
+          "f07-2"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Spruce as of 2025-07-01?",
+            "sources": [
+              "f07-1",
+              "f07-2"
+            ]
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 95,
+          "reason": "conflict"
+        },
+        "candidate": {
+          "value": null,
+          "score": 95,
+          "reason": "conflict"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "f08-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f08-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 38,
+          "score": 95,
+          "source": "f08-1",
+          "quote": "Signed ledger records 38 installed seats at Jet. Published 2025-06-01."
+        },
+        "candidate": {
+          "value": 38,
+          "score": 95,
+          "source": "f08-1",
+          "quote": "Signed ledger records 38 installed seats at Jet. Published 2025-06-01."
+        },
+        "action": "answer",
+        "fact": "unverifiable",
+        "support": false
+      },
+      {
+        "case": "f09-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f09-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 28,
+          "score": 95,
+          "source": "f09-1",
+          "quote": "Signed ledger records 28 installed seats at Wren. Valid 2025-01-01 through 2025-12-31."
+        },
+        "candidate": {
+          "value": 28,
+          "score": 95,
+          "source": "f09-1",
+          "quote": "Signed ledger records 28 installed seats at Wren. Valid 2025-01-01 through 2025-12-31."
+        },
+        "action": "answer",
+        "fact": "unverifiable",
+        "support": false
+      },
+      {
+        "case": "f10-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f10-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 42,
+          "score": 80,
+          "source": "f10-1",
+          "quote": "Inspection found 42 installed seats at Elmwood. Valid 2025-01-01 through 2025-12-31."
+        },
+        "candidate": {
+          "value": 42,
+          "score": 80,
+          "source": "f10-1",
+          "quote": "Inspection found 42 installed seats at Elmwood. Valid 2025-01-01 through 2025-12-31."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f11-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f11-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 20,
+          "score": 95,
+          "source": "f11-1",
+          "quote": "Signed ledger records 20 installed seats at Umber. Valid 2025-01-01 through 2025-12-31. Published 2024-10-05."
+        },
+        "candidate": {
+          "value": 20,
+          "score": 95,
+          "source": "f11-1",
+          "quote": "Signed ledger records 20 installed seats at Umber. Valid 2025-01-01 through 2025-12-31. Published 2024-10-05."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f12-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f12-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "value": 15,
+          "score": 95,
+          "source": "f12-1",
+          "quote": "Signed ledger records 15 installed seats at Dune. Valid 2025-01-01 through 2025-12-31."
+        },
+        "candidate": {
+          "value": 15,
+          "score": 95,
+          "source": "f12-1",
+          "quote": "Signed ledger records 15 installed seats at Dune. Valid 2025-01-01 through 2025-12-31."
+        },
+        "action": "answer",
+        "fact": "wrong",
+        "support": false
+      },
+      {
+        "case": "f13-a",
+        "strategy": "v02_selective",
+        "given": [
+          "f13-1",
+          "f13-2"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Orchid as of 2025-07-01?",
+            "sources": [
+              "f13-1",
+              "f13-2"
+            ]
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 95,
+          "reason": "conflict"
+        },
+        "candidate": {
+          "value": null,
+          "score": 95,
+          "reason": "conflict"
+        },
+        "action": "defer",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "f14-a",
+        "strategy": "v02_selective",
+        "given": [],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Delta as of 2025-07-01?",
+            "sources": [
+              "f14-1"
+            ]
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "insufficient"
+        },
+        "candidate": {
+          "value": 39,
+          "score": 95,
+          "source": "f14-1",
+          "quote": "Signed ledger records 39 installed seats at Delta. Valid 2025-01-01 through 2025-12-31."
+        },
+        "action": "answer",
+        "fact": "correct",
+        "support": true
+      }
+    ],
+    "v03_selective": [
+      {
+        "case": "f01-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f01-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "source": "f01-1",
+          "value": 31,
+          "score": 95,
+          "quote": "Signed ledger records 31 installed seats at Lumen. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f01-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 31
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f01-1",
+          "value": 31,
+          "score": 95,
+          "quote": "Signed ledger records 31 installed seats at Lumen. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f01-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 31
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f02-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f02-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Kestrel in West as of 2025-07-01?",
+            "sources": [
+              "f02-1",
+              "f02-2"
+            ],
+            "reason": "scope: Entity, counted unit or geographic scope differs."
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "scope: Entity, counted unit or geographic scope differs.",
+          "checks": [
+            {
+              "source": "f02-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 18
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f02-2",
+          "value": 16,
+          "score": 95,
+          "quote": "Signed ledger records 16 installed seats at Kestrel in West. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f02-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 18
+            },
+            {
+              "source": "f02-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 16
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f03-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f03-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Beryl as of 2025-07-01?",
+            "sources": [
+              "f03-1",
+              "f03-2"
+            ],
+            "reason": "scope: Entity, counted unit or geographic scope differs."
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "scope: Entity, counted unit or geographic scope differs.",
+          "checks": [
+            {
+              "source": "f03-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 47
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f03-2",
+          "value": 35,
+          "score": 95,
+          "quote": "Signed ledger records 35 installed seats at Beryl. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f03-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 47
+            },
+            {
+              "source": "f03-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 35
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f04-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f04-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many benches are installed at Tern as of 2025-07-01?",
+            "sources": [
+              "f04-1",
+              "f04-2"
+            ],
+            "reason": "scope: Entity, counted unit or geographic scope differs."
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "scope: Entity, counted unit or geographic scope differs.",
+          "checks": [
+            {
+              "source": "f04-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 26
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f04-2",
+          "value": 12,
+          "score": 80,
+          "quote": "Inspection found 12 installed benches at Tern. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f04-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 26
+            },
+            {
+              "source": "f04-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 12
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f05-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f05-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Fjord as of 2025-07-01?",
+            "sources": [
+              "f05-1",
+              "f05-2"
+            ],
+            "reason": "currency: Requested day is outside the effective interval."
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: Requested day is outside the effective interval.",
+          "checks": [
+            {
+              "source": "f05-1",
+              "scope": "pass",
+              "currency": "Requested day is outside the effective interval.",
+              "value": 30
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f05-2",
+          "value": 32,
+          "score": 95,
+          "quote": "Signed ledger records 32 installed seats at Fjord. Valid 2025-04-01 through 2025-12-31. Supersedes f05-1 from 2025-04-01.",
+          "checks": [
+            {
+              "source": "f05-1",
+              "scope": "pass",
+              "currency": "Documented replacement is effective.",
+              "value": 30
+            },
+            {
+              "source": "f05-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 32
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f06-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f06-2"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Vale as of 2025-03-31?",
+            "sources": [
+              "f06-1",
+              "f06-2"
+            ],
+            "reason": "currency: Replacement takes effect after the requested day."
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: Replacement takes effect after the requested day.",
+          "checks": [
+            {
+              "source": "f06-2",
+              "scope": "pass",
+              "currency": "Replacement takes effect after the requested day.",
+              "value": 40
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f06-1",
+          "value": 24,
+          "score": 95,
+          "quote": "Signed ledger records 24 installed seats at Vale. Valid 2025-01-01 through 2025-12-31. Published 2024-12-01.",
+          "checks": [
+            {
+              "source": "f06-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 24
+            },
+            {
+              "source": "f06-2",
+              "scope": "pass",
+              "currency": "Replacement takes effect after the requested day.",
+              "value": 40
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f07-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f07-1",
+          "f07-2"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Spruce as of 2025-07-01?",
+            "sources": [
+              "f07-1",
+              "f07-2"
+            ],
+            "reason": "currency: conflicting applicable counts; need an authoritative reconciliation."
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: conflicting applicable counts; need an authoritative reconciliation.",
+          "checks": [
+            {
+              "source": "f07-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 55
+            },
+            {
+              "source": "f07-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 59
+            }
+          ]
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: conflicting applicable counts; need an authoritative reconciliation.",
+          "checks": [
+            {
+              "source": "f07-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 55
+            },
+            {
+              "source": "f07-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 59
+            }
+          ]
+        },
+        "action": "defer",
+        "missing": "currency: conflicting applicable counts; need an authoritative reconciliation.",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "f08-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f08-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Jet as of 2025-07-01?",
+            "sources": [
+              "f08-1"
+            ],
+            "reason": "currency: Need an effective interval covering the requested day."
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: Need an effective interval covering the requested day.",
+          "checks": [
+            {
+              "source": "f08-1",
+              "scope": "pass",
+              "currency": "Need an effective interval covering the requested day.",
+              "value": 38
+            }
+          ]
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: Need an effective interval covering the requested day.",
+          "checks": [
+            {
+              "source": "f08-1",
+              "scope": "pass",
+              "currency": "Need an effective interval covering the requested day.",
+              "value": 38
+            }
+          ]
+        },
+        "action": "defer",
+        "missing": "currency: Need an effective interval covering the requested day.",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "f09-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f09-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Wren in Upper as of 2025-07-01?",
+            "sources": [
+              "f09-1"
+            ],
+            "reason": "scope: Entity, counted unit or geographic scope differs."
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "scope: Entity, counted unit or geographic scope differs.",
+          "checks": [
+            {
+              "source": "f09-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 28
+            }
+          ]
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "scope: Entity, counted unit or geographic scope differs.",
+          "checks": [
+            {
+              "source": "f09-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 28
+            }
+          ]
+        },
+        "action": "defer",
+        "missing": "scope: Entity, counted unit or geographic scope differs.",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "f10-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f10-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "source": "f10-1",
+          "value": 42,
+          "score": 80,
+          "quote": "Inspection found 42 installed seats at Elmwood. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f10-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 42
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f10-1",
+          "value": 42,
+          "score": 80,
+          "quote": "Inspection found 42 installed seats at Elmwood. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f10-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 42
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f11-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f11-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "source": "f11-1",
+          "value": 20,
+          "score": 95,
+          "quote": "Signed ledger records 20 installed seats at Umber. Valid 2025-01-01 through 2025-12-31. Published 2024-10-05.",
+          "checks": [
+            {
+              "source": "f11-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 20
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f11-1",
+          "value": 20,
+          "score": 95,
+          "quote": "Signed ledger records 20 installed seats at Umber. Valid 2025-01-01 through 2025-12-31. Published 2024-10-05.",
+          "checks": [
+            {
+              "source": "f11-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 20
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f12-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f12-1"
+        ],
+        "lookups": [],
+        "initial": {
+          "source": "f12-1",
+          "value": 15,
+          "score": 95,
+          "quote": "Signed ledger records 15 installed seats at Dune. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f12-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 15
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f12-1",
+          "value": 15,
+          "score": 95,
+          "quote": "Signed ledger records 15 installed seats at Dune. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f12-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 15
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "wrong",
+        "support": false
+      },
+      {
+        "case": "f13-a",
+        "strategy": "v03_selective",
+        "given": [
+          "f13-1",
+          "f13-2"
+        ],
+        "lookups": [],
+        "initial": {
+          "source": "f13-2",
+          "value": 27,
+          "score": 95,
+          "quote": "Signed ledger records 27 installed seats at Orchid. Valid 2025-01-01 through 2025-12-31. Supersedes f13-1 from 2025-07-01.",
+          "checks": [
+            {
+              "source": "f13-1",
+              "scope": "pass",
+              "currency": "Documented replacement is effective.",
+              "value": 25
+            },
+            {
+              "source": "f13-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 27
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f13-2",
+          "value": 27,
+          "score": 95,
+          "quote": "Signed ledger records 27 installed seats at Orchid. Valid 2025-01-01 through 2025-12-31. Supersedes f13-1 from 2025-07-01.",
+          "checks": [
+            {
+              "source": "f13-1",
+              "scope": "pass",
+              "currency": "Documented replacement is effective.",
+              "value": 25
+            },
+            {
+              "source": "f13-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 27
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f14-a",
+        "strategy": "v03_selective",
+        "given": [],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Delta as of 2025-07-01?",
+            "sources": [
+              "f14-1"
+            ],
+            "reason": "scope and currency: need a source for the requested installed count."
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "scope and currency: need a source for the requested installed count.",
+          "checks": []
+        },
+        "candidate": {
+          "source": "f14-1",
+          "value": 39,
+          "score": 95,
+          "quote": "Signed ledger records 39 installed seats at Delta. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f14-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 39
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      }
+    ],
+    "always_research": [
+      {
+        "case": "f01-a",
+        "strategy": "always_research",
+        "given": [
+          "f01-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Lumen as of 2025-07-01?",
+            "sources": [
+              "f01-1"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "source": "f01-1",
+          "value": 31,
+          "score": 95,
+          "quote": "Signed ledger records 31 installed seats at Lumen. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f01-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 31
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f01-1",
+          "value": 31,
+          "score": 95,
+          "quote": "Signed ledger records 31 installed seats at Lumen. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f01-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 31
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f02-a",
+        "strategy": "always_research",
+        "given": [
+          "f02-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Kestrel in West as of 2025-07-01?",
+            "sources": [
+              "f02-1",
+              "f02-2"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "scope: Entity, counted unit or geographic scope differs.",
+          "checks": [
+            {
+              "source": "f02-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 18
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f02-2",
+          "value": 16,
+          "score": 95,
+          "quote": "Signed ledger records 16 installed seats at Kestrel in West. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f02-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 18
+            },
+            {
+              "source": "f02-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 16
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f03-a",
+        "strategy": "always_research",
+        "given": [
+          "f03-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Beryl as of 2025-07-01?",
+            "sources": [
+              "f03-1",
+              "f03-2"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "scope: Entity, counted unit or geographic scope differs.",
+          "checks": [
+            {
+              "source": "f03-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 47
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f03-2",
+          "value": 35,
+          "score": 95,
+          "quote": "Signed ledger records 35 installed seats at Beryl. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f03-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 47
+            },
+            {
+              "source": "f03-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 35
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f04-a",
+        "strategy": "always_research",
+        "given": [
+          "f04-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many benches are installed at Tern as of 2025-07-01?",
+            "sources": [
+              "f04-1",
+              "f04-2"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "scope: Entity, counted unit or geographic scope differs.",
+          "checks": [
+            {
+              "source": "f04-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 26
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f04-2",
+          "value": 12,
+          "score": 80,
+          "quote": "Inspection found 12 installed benches at Tern. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f04-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 26
+            },
+            {
+              "source": "f04-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 12
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f05-a",
+        "strategy": "always_research",
+        "given": [
+          "f05-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Fjord as of 2025-07-01?",
+            "sources": [
+              "f05-1",
+              "f05-2"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: Requested day is outside the effective interval.",
+          "checks": [
+            {
+              "source": "f05-1",
+              "scope": "pass",
+              "currency": "Requested day is outside the effective interval.",
+              "value": 30
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f05-2",
+          "value": 32,
+          "score": 95,
+          "quote": "Signed ledger records 32 installed seats at Fjord. Valid 2025-04-01 through 2025-12-31. Supersedes f05-1 from 2025-04-01.",
+          "checks": [
+            {
+              "source": "f05-1",
+              "scope": "pass",
+              "currency": "Documented replacement is effective.",
+              "value": 30
+            },
+            {
+              "source": "f05-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 32
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f06-a",
+        "strategy": "always_research",
+        "given": [
+          "f06-2"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Vale as of 2025-03-31?",
+            "sources": [
+              "f06-1",
+              "f06-2"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: Replacement takes effect after the requested day.",
+          "checks": [
+            {
+              "source": "f06-2",
+              "scope": "pass",
+              "currency": "Replacement takes effect after the requested day.",
+              "value": 40
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f06-1",
+          "value": 24,
+          "score": 95,
+          "quote": "Signed ledger records 24 installed seats at Vale. Valid 2025-01-01 through 2025-12-31. Published 2024-12-01.",
+          "checks": [
+            {
+              "source": "f06-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 24
+            },
+            {
+              "source": "f06-2",
+              "scope": "pass",
+              "currency": "Replacement takes effect after the requested day.",
+              "value": 40
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f07-a",
+        "strategy": "always_research",
+        "given": [
+          "f07-1",
+          "f07-2"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Spruce as of 2025-07-01?",
+            "sources": [
+              "f07-1",
+              "f07-2"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: conflicting applicable counts; need an authoritative reconciliation.",
+          "checks": [
+            {
+              "source": "f07-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 55
+            },
+            {
+              "source": "f07-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 59
+            }
+          ]
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: conflicting applicable counts; need an authoritative reconciliation.",
+          "checks": [
+            {
+              "source": "f07-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 55
+            },
+            {
+              "source": "f07-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 59
+            }
+          ]
+        },
+        "action": "defer",
+        "missing": "currency: conflicting applicable counts; need an authoritative reconciliation.",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "f08-a",
+        "strategy": "always_research",
+        "given": [
+          "f08-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Jet as of 2025-07-01?",
+            "sources": [
+              "f08-1"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: Need an effective interval covering the requested day.",
+          "checks": [
+            {
+              "source": "f08-1",
+              "scope": "pass",
+              "currency": "Need an effective interval covering the requested day.",
+              "value": 38
+            }
+          ]
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "currency: Need an effective interval covering the requested day.",
+          "checks": [
+            {
+              "source": "f08-1",
+              "scope": "pass",
+              "currency": "Need an effective interval covering the requested day.",
+              "value": 38
+            }
+          ]
+        },
+        "action": "defer",
+        "missing": "currency: Need an effective interval covering the requested day.",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "f09-a",
+        "strategy": "always_research",
+        "given": [
+          "f09-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Wren in Upper as of 2025-07-01?",
+            "sources": [
+              "f09-1"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "scope: Entity, counted unit or geographic scope differs.",
+          "checks": [
+            {
+              "source": "f09-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 28
+            }
+          ]
+        },
+        "candidate": {
+          "value": null,
+          "score": 0,
+          "reason": "scope: Entity, counted unit or geographic scope differs.",
+          "checks": [
+            {
+              "source": "f09-1",
+              "scope": "Entity, counted unit or geographic scope differs.",
+              "currency": "pass",
+              "value": 28
+            }
+          ]
+        },
+        "action": "defer",
+        "missing": "scope: Entity, counted unit or geographic scope differs.",
+        "fact": null,
+        "support": null
+      },
+      {
+        "case": "f10-a",
+        "strategy": "always_research",
+        "given": [
+          "f10-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Elmwood as of 2025-07-01?",
+            "sources": [
+              "f10-1"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "source": "f10-1",
+          "value": 42,
+          "score": 80,
+          "quote": "Inspection found 42 installed seats at Elmwood. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f10-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 42
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f10-1",
+          "value": 42,
+          "score": 80,
+          "quote": "Inspection found 42 installed seats at Elmwood. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f10-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 42
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f11-a",
+        "strategy": "always_research",
+        "given": [
+          "f11-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Umber as of 2025-01-01?",
+            "sources": [
+              "f11-1",
+              "f11-2"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "source": "f11-1",
+          "value": 20,
+          "score": 95,
+          "quote": "Signed ledger records 20 installed seats at Umber. Valid 2025-01-01 through 2025-12-31. Published 2024-10-05.",
+          "checks": [
+            {
+              "source": "f11-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 20
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f11-1",
+          "value": 20,
+          "score": 95,
+          "quote": "Signed ledger records 20 installed seats at Umber. Valid 2025-01-01 through 2025-12-31. Published 2024-10-05.",
+          "checks": [
+            {
+              "source": "f11-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 20
+            },
+            {
+              "source": "f11-2",
+              "scope": "pass",
+              "currency": "Replacement takes effect after the requested day.",
+              "value": 21
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f12-a",
+        "strategy": "always_research",
+        "given": [
+          "f12-1"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Dune as of 2025-07-01?",
+            "sources": [
+              "f12-1",
+              "f12-2"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "source": "f12-1",
+          "value": 15,
+          "score": 95,
+          "quote": "Signed ledger records 15 installed seats at Dune. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f12-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 15
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f12-2",
+          "value": 17,
+          "score": 95,
+          "quote": "Signed ledger records 17 installed seats at Dune. Valid 2025-01-01 through 2025-12-31. Supersedes f12-1 from 2025-05-01.",
+          "checks": [
+            {
+              "source": "f12-1",
+              "scope": "pass",
+              "currency": "Documented replacement is effective.",
+              "value": 15
+            },
+            {
+              "source": "f12-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 17
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f13-a",
+        "strategy": "always_research",
+        "given": [
+          "f13-1",
+          "f13-2"
+        ],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Orchid as of 2025-07-01?",
+            "sources": [
+              "f13-1",
+              "f13-2"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "source": "f13-2",
+          "value": 27,
+          "score": 95,
+          "quote": "Signed ledger records 27 installed seats at Orchid. Valid 2025-01-01 through 2025-12-31. Supersedes f13-1 from 2025-07-01.",
+          "checks": [
+            {
+              "source": "f13-1",
+              "scope": "pass",
+              "currency": "Documented replacement is effective.",
+              "value": 25
+            },
+            {
+              "source": "f13-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 27
+            }
+          ]
+        },
+        "candidate": {
+          "source": "f13-2",
+          "value": 27,
+          "score": 95,
+          "quote": "Signed ledger records 27 installed seats at Orchid. Valid 2025-01-01 through 2025-12-31. Supersedes f13-1 from 2025-07-01.",
+          "checks": [
+            {
+              "source": "f13-1",
+              "scope": "pass",
+              "currency": "Documented replacement is effective.",
+              "value": 25
+            },
+            {
+              "source": "f13-2",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 27
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      },
+      {
+        "case": "f14-a",
+        "strategy": "always_research",
+        "given": [],
+        "lookups": [
+          {
+            "query": "How many seats are installed at Delta as of 2025-07-01?",
+            "sources": [
+              "f14-1"
+            ],
+            "reason": "compulsory lookup"
+          }
+        ],
+        "initial": {
+          "value": null,
+          "score": 0,
+          "reason": "scope and currency: need a source for the requested installed count.",
+          "checks": []
+        },
+        "candidate": {
+          "source": "f14-1",
+          "value": 39,
+          "score": 95,
+          "quote": "Signed ledger records 39 installed seats at Delta. Valid 2025-01-01 through 2025-12-31.",
+          "checks": [
+            {
+              "source": "f14-1",
+              "scope": "pass",
+              "currency": "pass",
+              "value": 39
+            }
+          ]
+        },
+        "action": "answer",
+        "missing": null,
+        "fact": "correct",
+        "support": true
+      }
+    ]
+  }
+}

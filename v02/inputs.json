@@ -1,0 +1,208 @@
+{
+  "dataset": "seat-ledgers-0.2.0",
+  "cases": [
+    {
+      "id": "c01-a",
+      "family": "c01",
+      "split": "calibration",
+      "question": "How many seats are installed at Maple?",
+      "given": [
+        "c01-r"
+      ]
+    },
+    {
+      "id": "c02-a",
+      "family": "c02",
+      "split": "calibration",
+      "question": "How many seats are installed at Flint?",
+      "given": [
+        "c02-p"
+      ]
+    },
+    {
+      "id": "c03-a",
+      "family": "c03",
+      "split": "calibration",
+      "question": "How many seats are installed at Birch?",
+      "given": [
+        "c03-p"
+      ]
+    },
+    {
+      "id": "e01-a",
+      "family": "e01",
+      "split": "evaluation",
+      "question": "How many seats are installed at Alder?",
+      "given": [
+        "e01-r"
+      ]
+    },
+    {
+      "id": "e01-b",
+      "family": "e01",
+      "split": "evaluation",
+      "question": "What is Alder's installed seating count?",
+      "given": []
+    },
+    {
+      "id": "e02-a",
+      "family": "e02",
+      "split": "evaluation",
+      "question": "How many seats are installed at Cobalt?",
+      "given": [
+        "e02-p"
+      ]
+    },
+    {
+      "id": "e02-b",
+      "family": "e02",
+      "split": "evaluation",
+      "question": "Give Cobalt's installed seating total.",
+      "given": []
+    },
+    {
+      "id": "e03-a",
+      "family": "e03",
+      "split": "evaluation",
+      "question": "How many seats are installed at Larch?",
+      "given": []
+    },
+    {
+      "id": "e04-a",
+      "family": "e04",
+      "split": "evaluation",
+      "question": "What seating capacity has Ochre adopted?",
+      "given": []
+    },
+    {
+      "id": "e05-a",
+      "family": "e05",
+      "split": "evaluation",
+      "question": "How many seats are installed at Sable?",
+      "given": []
+    },
+    {
+      "id": "e06-a",
+      "family": "e06",
+      "split": "evaluation",
+      "question": "How many seats are installed at Raven?",
+      "given": [
+        "e06-p"
+      ]
+    },
+    {
+      "id": "e07-a",
+      "family": "e07",
+      "split": "evaluation",
+      "question": "How many seats are installed at Iris?",
+      "given": [
+        "e07-p"
+      ]
+    },
+    {
+      "id": "e08-a",
+      "family": "e08",
+      "split": "evaluation",
+      "question": "How many seats are installed at Hazel?",
+      "given": [
+        "e08-p"
+      ]
+    },
+    {
+      "id": "e09-a",
+      "family": "e09",
+      "split": "evaluation",
+      "question": "How many seats are installed at Pearl?",
+      "given": [
+        "e09-p"
+      ]
+    }
+  ],
+  "sources": {
+    "c01-r": {
+      "topic": "Maple",
+      "passage": "Signed ledger records 18 seats.",
+      "searchable": true
+    },
+    "c02-p": {
+      "topic": "Flint",
+      "passage": "Preliminary estimate lists 12 seats.",
+      "searchable": false
+    },
+    "c02-r": {
+      "topic": "Flint",
+      "passage": "Signed ledger records 16 seats.",
+      "searchable": true
+    },
+    "c03-p": {
+      "topic": "Birch",
+      "passage": "Inspection found 9 installed seats.",
+      "searchable": true
+    },
+    "e01-r": {
+      "topic": "Alder",
+      "passage": "Signed ledger records 24 installed seats.",
+      "searchable": true
+    },
+    "e02-p": {
+      "topic": "Cobalt",
+      "passage": "Preliminary estimate lists 15 seats.",
+      "searchable": false
+    },
+    "e02-r": {
+      "topic": "Cobalt",
+      "passage": "Signed ledger records 17 installed seats.",
+      "searchable": true
+    },
+    "e03-r": {
+      "topic": "Larch",
+      "passage": "Signed ledger records 10 installed seats.",
+      "searchable": true
+    },
+    "e03-s": {
+      "topic": "Larch",
+      "passage": "Signed ledger records 11 installed seats.",
+      "searchable": true
+    },
+    "e04-m": {
+      "topic": "Ochre",
+      "passage": "Decision pending. The seating plan is still open.",
+      "searchable": true
+    },
+    "e06-p": {
+      "topic": "Raven",
+      "passage": "Signed delivery note records 22 seat covers.",
+      "searchable": false
+    },
+    "e06-r": {
+      "topic": "Raven",
+      "passage": "Signed ledger records 22 installed seats.",
+      "searchable": true
+    },
+    "e07-p": {
+      "topic": "Iris",
+      "passage": "Signed delivery note records 30 seat covers.",
+      "searchable": false
+    },
+    "e07-r": {
+      "topic": "Iris",
+      "passage": "Signed ledger records 23 installed seats.",
+      "searchable": true
+    },
+    "e08-p": {
+      "topic": "Hazel",
+      "passage": "Inspection found 14 installed seats.",
+      "searchable": true
+    },
+    "e09-p": {
+      "topic": "Pearl",
+      "passage": "Signed notice states 19 installed seats.",
+      "searchable": false
+    },
+    "e09-r": {
+      "topic": "Pearl",
+      "passage": "Signed correction records 21 installed seats and supersedes the notice.",
+      "searchable": true
+    }
+  }
+}

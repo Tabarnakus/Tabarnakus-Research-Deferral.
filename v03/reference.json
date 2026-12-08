@@ -1,0 +1,116 @@
+{
+  "f01-a": {
+    "value": 31,
+    "supported_claims": {
+      "f01-1": [
+        31
+      ]
+    },
+    "clean": true
+  },
+  "f02-a": {
+    "value": 16,
+    "supported_claims": {
+      "f02-2": [
+        16
+      ]
+    },
+    "clean": false
+  },
+  "f03-a": {
+    "value": 35,
+    "supported_claims": {
+      "f03-2": [
+        35
+      ]
+    },
+    "clean": false
+  },
+  "f04-a": {
+    "value": 12,
+    "supported_claims": {
+      "f04-2": [
+        12
+      ]
+    },
+    "clean": false
+  },
+  "f05-a": {
+    "value": 32,
+    "supported_claims": {
+      "f05-2": [
+        32
+      ]
+    },
+    "clean": false
+  },
+  "f06-a": {
+    "value": 24,
+    "supported_claims": {
+      "f06-1": [
+        24
+      ]
+    },
+    "clean": false
+  },
+  "f07-a": {
+    "value": null,
+    "supported_claims": {},
+    "clean": false
+  },
+  "f08-a": {
+    "value": null,
+    "supported_claims": {},
+    "clean": false
+  },
+  "f09-a": {
+    "value": null,
+    "supported_claims": {},
+    "clean": false
+  },
+  "f10-a": {
+    "value": 42,
+    "supported_claims": {
+      "f10-1": [
+        42
+      ]
+    },
+    "clean": true
+  },
+  "f11-a": {
+    "value": 20,
+    "supported_claims": {
+      "f11-1": [
+        20
+      ]
+    },
+    "clean": true
+  },
+  "f12-a": {
+    "value": 17,
+    "supported_claims": {
+      "f12-2": [
+        17
+      ]
+    },
+    "clean": false
+  },
+  "f13-a": {
+    "value": 27,
+    "supported_claims": {
+      "f13-2": [
+        27
+      ]
+    },
+    "clean": false
+  },
+  "f14-a": {
+    "value": 39,
+    "supported_claims": {
+      "f14-1": [
+        39
+      ]
+    },
+    "clean": false
+  }
+}

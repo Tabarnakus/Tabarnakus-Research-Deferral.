@@ -1,0 +1,139 @@
+{
+  "candidate": "Research Deferral v0.3 RC2",
+  "files": {
+    "LICENSES/CC-BY-4.0.txt": {
+      "attribution": "Creative Commons; license text dedicated to the public domain under CC0",
+      "license": "license notice",
+      "origin": "https://creativecommons.org/licenses/by/4.0/legalcode (plain text from Debian common-licenses)",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    "LICENSES/MIT.txt": {
+      "attribution": "Standard MIT license form; copyright line credits Research Deferral contributors",
+      "license": "license notice",
+      "origin": "https://opensource.org/license/mit",
+      "sha256": "e618a1e2a0bdff529e67890147e41faff9f8337976d6d3687cd91b12a8a17e1e"
+    },
+    "NOTICE.md": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "CC-BY-4.0",
+      "origin": "RC2 project packaging source: rc2/NOTICE.md",
+      "sha256": "9d6986f060ecdc956d945ae627389f68a14951a934ebc37e9d4d04bc7a2c135b"
+    },
+    "QUICKSTART.md": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "CC-BY-4.0",
+      "origin": "RC2 project packaging source: rc2/QUICKSTART.md",
+      "sha256": "288673d1bcfca8e55e30f25f1f459feec8a0f9cd675c9a77a8a0686ce62b52dc"
+    },
+    "benchmark.py": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "MIT",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/benchmark.py",
+      "sha256": "7f669e2e6cf42b0c29520acd3068c80461442634c56f0d29cffc2551e613afcf"
+    },
+    "benchmark_v03.py": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "MIT",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/benchmark_v03.py",
+      "sha256": "56e33c372d226d5cf4d66ca178d7a0337ea1a203ae1424a048f36d4844587563"
+    },
+    "reproduce.py": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "MIT",
+      "origin": "5bf2cbb4df9c5ae55cf403eb3f2ad4b9133f436a:prototypes/requires-further-research/release_candidate/reproduce.py",
+      "sha256": "7939f467b734a8e9ff898b2b90de49f72e6b4983e5f23009192076389ab9b87a"
+    },
+    "test_benchmark.py": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "MIT",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/test_benchmark.py",
+      "sha256": "3dbbaffbc821f626c1d59f232f8d23f7e343c628609901e365bcaa5791048780"
+    },
+    "test_v03.py": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "MIT",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/test_v03.py",
+      "sha256": "90435d954bf06f4746fbcbb5009fd5c8403e27e8aaa365796d677fb730278baf"
+    },
+    "v02/inputs.json": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "CC-BY-4.0",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/v02/inputs.json",
+      "sha256": "6f974745bb2ad5e204dca6a6a4a58b8f0e84bff87aea812334897dd8537b4c97"
+    },
+    "v02/policy.json": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "CC-BY-4.0",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/v02/policy.json",
+      "sha256": "0330fc8e5ffeed6c4fa1a1477214f4cf9477b21bf98f13b3389c37a44846d2e1"
+    },
+    "v02/protocol.md": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "CC-BY-4.0",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/v02/protocol.md",
+      "sha256": "45a09b987616b50b2cbfb0a05e4babadbdf0b0aeb8c6e6ea22f629f0c1e81754"
+    },
+    "v02/reference.json": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "CC-BY-4.0",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/v02/reference.json",
+      "sha256": "d84fa7bde5ded02e6f512a68e7c8e869f573619cd1fcf45ff0912205a08c989a"
+    },
+    "v02/result.json": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "CC-BY-4.0",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/v02/result.json",
+      "sha256": "f39e3c733cdbb404a4b247d8b7443d99ed95c0e46038c7fe982f37e313711dcb"
+    },
+    "v02/worker.py": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "MIT",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/v02/worker.py",
+      "sha256": "7e63b566d3177bead953bb237aa77b3f2aa4a4d7ea77fe3f16e3064925d2ca6e"
+    },
+    "v03/inputs.json": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "CC-BY-4.0",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/v03/inputs.json",
+      "sha256": "8eb795ef4caa997d50d8dfd2055b544870cdd3bdbbf47247f857da85411eb0c5"
+    },
+    "v03/protocol.md": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "CC-BY-4.0",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/v03/protocol.md",
+      "sha256": "959dd4421c740cdc59903a7041886e870ff0b190549f9a6348ea81d1dfea11a8"
+    },
+    "v03/reference.json": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "CC-BY-4.0",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/v03/reference.json",
+      "sha256": "406207a95a285c04d3e82e87e19c76866e3c70c8b50a6fd6b7a9ac8bcd7b7c02"
+    },
+    "v03/result.json": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "CC-BY-4.0",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/v03/result.json",
+      "sha256": "505ffeca782e9df25c6bf9c2d23d3bd5f067e96c8892aeef12f64df19542f939"
+    },
+    "v03/worker.py": {
+      "attribution": "Research Deferral contributors, 2026",
+      "license": "MIT",
+      "origin": "0a31f89c13bc11abc16af20a76ab1c38c6d80096:prototypes/requires-further-research/v03/worker.py",
+      "sha256": "fd7cbf64b030fa6176537dd64f089ec71d0a07ce86f1e9d37c0f9d95f5261747"
+    }
+  },
+  "generator_revisions": {
+    "v02": "f030a0ea379ba893782cfad3beb306a8e25194a3",
+    "v03": "c22cdaf23e7bc7d932c839ed747d0b21afa9711b"
+  },
+  "manifest_metadata": {
+    "attribution": "Research Deferral contributors, 2026",
+    "integrity": "Covered by the external ZIP SHA-256.",
+    "license": "CC-BY-4.0",
+    "origin": "Generated by rc2/build.py",
+    "path": "MANIFEST.json"
+  },
+  "provenance": "Project-authored software and documentation, fictional cases and deterministic outputs.",
+  "rc1_commit": "5bf2cbb4df9c5ae55cf403eb3f2ad4b9133f436a",
+  "rc1_zip_sha256": "3ec310a5a5eaf35f160cdd58eab7b7892fd78a96ed4e3a7807a5dc500e2e0379"
+}
